@@ -1,4 +1,4 @@
-# license_plate_detect
+# Parking_Lot_App
 
 license detection model by trungdinh22
 Github repository: https://github.com/trungdinh22/License-Plate-Recognition
